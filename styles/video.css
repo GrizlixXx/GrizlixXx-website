@@ -1,0 +1,164 @@
+.thumbnail {
+  width: 100%;
+  cursor: pointer;
+}
+
+.video-title {
+  margin-top: 0px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.profile-picture {
+  width: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.thumbnail-row {
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.video-author,
+.video-stats {
+  font-size: 12px;
+  color: rgb(96, 96, 96);
+}
+
+.video-author {
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+
+.video-info-grid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+@media (max-width: 1200px) {
+  .video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+  }
+}
+
+@media (min-width: 1200.1px) {
+  .video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+    margin-left: 158px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .video-title {
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 449px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 450px) and (max-width: 650px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 751px) and (max-width: 1000px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000.1px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .video-title {
+    margin-top: 0px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+
+  .video-author,
+  .video-stats {
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+  }
+}
+
+.video-time {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px;
+  border-radius: 2px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 8px;
+  right: 5px;
+}
+
+.author-tooltip {
+  position: absolute;
+  display: flex;
+  background-color: white;
+  visibility: hidden;
+  border-radius: 6px;
+  border: none;
+  width: 200px;
+  padding: 12px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.15);
+  gap: 5px;
+  align-items: center;
+  opacity: 0;
+}
+
+.channel-picture:hover .author-tooltip {
+  transition: opacity 0.25s;
+  opacity: 1;
+  visibility: visible;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-picture-tooltip {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+.author-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.author-stats {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+}
